@@ -1,0 +1,48 @@
+export type SocialLink = {
+  label: string;
+  href: string;
+};
+
+export type Project = {
+  title: string;
+  description: string;
+  year: string;
+  role: string;
+  href: string;
+  image?: string;
+};
+
+export type Product = {
+  title: string;
+  description: string;
+  badge?: string;
+  href: string;
+};
+
+export type PortfolioData = {
+  person: {
+    name: string;
+    title: string;
+    location: string;
+    currentCompany: string;
+    email: string;
+    avatar: string;
+    profileImage: string;
+    availability: string;
+  };
+  intro: {
+    eyebrow: string;
+    headline: string;
+    description: string;
+  };
+  projects: Project[];
+  products: Product[];
+  about: {
+    paragraphs: string[];
+  };
+  contact: {
+    title: string;
+    description: string;
+  };
+  socials: SocialLink[];
+};
