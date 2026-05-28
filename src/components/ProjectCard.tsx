@@ -44,6 +44,8 @@ export function ProjectCard({ project }: Props) {
             <span>{project.year}</span>
             <span>•</span>
             <span>{project.role}</span>
+            <span>•</span>
+            <span>{project.company} Company</span>
           </div>
         </div>
       </Card>

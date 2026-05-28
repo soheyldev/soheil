@@ -15,7 +15,7 @@ export const portfolioData: PortfolioData = {
   home: {
     about: "I build reliable, scalable and maintainable software products. My work focuses on clean architecture, useful interfaces, performance, and solving real business problems through technology.",
     experience: "+10",
-    deliveredProject: "12",
+    deliveredProject: "20",
     productFocused: "100%"
   },
 
@@ -32,9 +32,10 @@ export const portfolioData: PortfolioData = {
       description:
         "A clean product experience for an AI-powered laboratory platform.",
       year: "2024",
-      role: "Architecture, Developer, Project Manager",
+      role: "Architect, Developer, Project Manager",
       href: "#",
-      image: "/images/project-morva.jpg"
+      image: "/images/project-morva.jpg",
+      company: "Behsazan Mellat"
     },
     {
       // title: "Suspicious Transaction and Activity Detection Rules",
@@ -44,16 +45,18 @@ export const portfolioData: PortfolioData = {
       year: "2023",
       role: "Developer",
       href: "#",
-      image: "/images/project-rectangle.jpg"
+      image: "/images/project-rectangle.jpg",
+      company: "Behsazan Mellat"
     },
     {
       title: "Suspicious Transaction and Activity Report",
       description:
         "A minimal productivity platform made for small creative teams.",
       year: "2026",
-      role: "Architecture, Developer, Project Manager",
+      role: "Architect, Developer, Project Manager",
       href: "#",
-      image: "/images/project-simply.jpg"
+      image: "/images/project-simply.jpg",
+      company: "Behsazan Mellat"
     }
   ],
 
@@ -117,5 +120,25 @@ export const portfolioData: PortfolioData = {
       label: "Instagram",
       href: "https://instagram.com/soheyl.dev"
     }
+  ],
+
+  skills: ["Python", "FastAPI", "SQLAlchemy", "Alembic", "Pydantic", "pytest", "JavaScript", "TypeScript", "React", "Next.js", "PostgreSQL", "Microsoft SQL Server", "IBM Db2 for z/OS", /*"Db2 for LUW",*/
+          "IBM Cognos Analytics", "IBM InfoSphere DataStage and QualityStage Designer client", "Celery", "RabbitMQ", "Linux", "Docker"  ],
+  hobbies: ["Tennis", "Movies", "Series", "Book", "Chess"],
+  educations: [
+  {
+    title: "Artificial Intelligence and Robotics",
+    description: "Thesis Title: Detecting Camouflage Objects using Deep Learning",
+    badge: "MSc",
+    average: "18.42",
+    year: "",
+  },
+  {
+    title: "Software Engineering",
+    description: "Final Project: Market Basket Analysis using Association Rules",
+    badge: "BA",
+    average: "17.68",
+    year: "",
+  },
   ]
 };

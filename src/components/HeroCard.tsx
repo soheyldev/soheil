@@ -22,6 +22,23 @@ export function HeroCard({ data }: Props) {
       toast.error("Could not copy email");
     }
   }
+async function getInTouch() {
+  const telegramUsername = "soheyldev";
+
+  const appUrl = `tg://resolve?domain=${telegramUsername}`;
+  const webUrl = `https://t.me/${telegramUsername}`;
+
+  try {
+    window.location.href = appUrl;
+
+    setTimeout(() => {
+      window.open(webUrl, "_blank", "noreferrer");
+    }, 400);
+  } catch {
+    window.open(webUrl, "_blank", "noreferrer");
+  }
+}
+
 
   return (
     <Card className="overflow-hidden p-5 lg:sticky lg:top-[86px]">
@@ -59,29 +76,46 @@ export function HeroCard({ data }: Props) {
           <span>Currently at {person.currentCompany}</span>
         </div>
       </div>
-      {/* <div className="mt-5 flex items-center gap-3 rounded-[1rem] gap-1.5 rounded-full bg-[#0d3b2b] px-2.5 py-1 shadow-[0_0_18px_rgba(16,185,129,0.18)]">
-          <span className="h-1.5 w-1.5 rounded-full bg-[#19d38a]" />
-          <span className="text-[9px] font-semibold uppercase tracking-[0.20em] text-[#19d38a]">
-            {person.availability}
-          </span>
-      </div> */}
 
       <div className="mt-8">
         <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">
           {intro.eyebrow}
         </p>
 
-        <h2 className="mt-3 max-w-[360px] text-[30px] font-semibold leading-[1.02] tracking-[-0.075em] sm:text-[36px] lg:text-[36px]">
+        {/* <h2 className="mt-3 max-w-[360px] text-[30px] font-semibold leading-[1.02] tracking-[-0.075em] sm:text-[36px] lg:text-[36px]">
+          {intro.headline}
+        </h2> 
+        <p className="mt-5 max-w-[360px] text-[14px] leading-7 text-muted-foreground">
+          {intro.description}
+        </p> */ }
+
+        <h2 className="mt-3 max-w-[360px] md:max-w-[500px] text-[30px] font-semibold leading-[1.02] tracking-[-0.075em] sm:text-[36px] lg:text-[36px]">
           {intro.headline}
         </h2>
 
-        <p className="mt-5 max-w-[360px] text-[14px] leading-7 text-muted-foreground">
+        <p className="mt-5 max-w-[360px] md:max-w-[500px] text-[14px] leading-7 text-muted-foreground">
           {intro.description}
         </p>
+
       </div>
 
-      <div className="mt-8 grid grid-cols-2 gap-3">
-        <Button variant="primary" onClick={copyEmail} className="h-10 gap-2 text-[13px]">
+      {/* <div className="mt-4 grid grid-cols-2 gap-3">
+        <Button variant="primary" onClick={getInTouch} className="h-10 gap-2 text-[13px]">
+          <Send className="h-4 w-4" />
+          Hire Me
+        </Button>
+
+        <Button
+          variant="secondary"
+          onClick={copyEmail}
+          className="h-10 gap-2 text-[13px]"
+        >
+          <Copy className="h-4 w-4" />
+          Copy Email
+        </Button>
+      </div> */}
+      <div className="mt-4 grid grid-cols-2 gap-3 md:max-w-[360px]">
+        <Button variant="primary" onClick={getInTouch} className="h-10 gap-2 text-[13px]">
           <Send className="h-4 w-4" />
           Hire Me
         </Button>

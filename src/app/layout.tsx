@@ -11,8 +11,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Brian Do — Product Designer",
-  description: "Portfolio website for Brian Do, Product Designer based in Jakarta."
+  title: "Soheil Azimi — Software Engineer",
+  description: "Portfolio website for Soheil Azimi, Software Engineer based in Iran."
 };
 
 export default function RootLayout({

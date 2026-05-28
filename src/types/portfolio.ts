@@ -10,6 +10,7 @@ export type Project = {
   role: string;
   href: string;
   image?: string;
+  company: string;
 };
 
 export type Product = {
@@ -18,6 +19,16 @@ export type Product = {
   badge?: string;
   href: string;
 };
+
+export type Education = {
+  title: string;
+  description: string;
+  badge?: string;
+  average: string;
+  year: string;
+};
+
+
 
 export type PortfolioData = {
   person: {
@@ -51,4 +62,7 @@ export type PortfolioData = {
     description: string;
   };
   socials: SocialLink[];
+  skills: string[];
+  hobbies: string[];
+  educations: Education[];
 };

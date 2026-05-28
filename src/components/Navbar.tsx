@@ -53,7 +53,7 @@ export function Navbar({ activeTab, onTabChange, onHireClick }: Props) {
 
   return (
     // <div className="sticky top-3 z-50 mb-4 flex w-full justify-center px-3 sm:top-4 sm:mb-5">
-  <div className="sticky top-8 z-50 mb-10 flex w-full justify-center px-3 sm:top-8 sm:mb-15">
+  <div className="sticky top-2 z-50 mb-6 flex w-full justify-center px-3 sm:top-2 sm:mb-6">
 
       <nav
         className="

@@ -120,7 +120,7 @@ export function HomeShell({ data }: Props) {
           <HeroCard data={data} />
         </aside>
 
-        <div className="min-w-0 space-y-4 sm:space-y-5">
+        <div className="min-w-0 space-y-4 sm:space-y-5 ">
           {content}
           <Footer data={data} />
         </div>
