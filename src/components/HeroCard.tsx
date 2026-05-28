@@ -24,72 +24,79 @@ export function HeroCard({ data }: Props) {
   }
 
   return (
-    <Card className="overflow-hidden p-5 sm:p-6 lg:sticky lg:top-8">
+    <Card className="overflow-hidden p-5 lg:sticky lg:top-[86px]">
       <div className="flex items-center gap-4">
-        <div className="relative h-[72px] w-[72px] overflow-hidden rounded-full border border-border bg-muted">
+        <div className="relative h-[64px] w-[64px] overflow-hidden rounded-full border border-border bg-muted">
           <Image
             src={person.avatar}
             alt={person.name}
             fill
-            sizes="72px"
+            sizes="64px"
             className="object-cover"
             priority
           />
         </div>
 
         <div className="min-w-0">
-          <h1 className="text-[28px] font-semibold leading-none tracking-[-0.06em] sm:text-[34px]">
+          <h1 className="text-[25px] font-semibold leading-none tracking-[-0.06em] sm:text-[29px]">
             {person.name}
           </h1>
-          <p className="mt-2 text-sm text-muted-foreground">
+
+          <p className="mt-2 text-[13px] text-muted-foreground sm:text-sm">
             {person.title}
           </p>
         </div>
       </div>
 
       <div className="mt-7 space-y-3">
-        <div className="flex items-center gap-2 text-sm text-muted-foreground">
+        <div className="flex items-center gap-2 text-[13px] text-muted-foreground sm:text-sm">
           <MapPin className="h-4 w-4" />
           <span>{person.location}</span>
         </div>
 
-        <div className="flex items-center gap-2 text-sm text-muted-foreground">
+        <div className="flex items-center gap-2 text-[13px] text-muted-foreground sm:text-sm">
           <Sparkles className="h-4 w-4" />
           <span>Currently at {person.currentCompany}</span>
         </div>
       </div>
+      {/* <div className="mt-5 flex items-center gap-3 rounded-[1rem] gap-1.5 rounded-full bg-[#0d3b2b] px-2.5 py-1 shadow-[0_0_18px_rgba(16,185,129,0.18)]">
+          <span className="h-1.5 w-1.5 rounded-full bg-[#19d38a]" />
+          <span className="text-[9px] font-semibold uppercase tracking-[0.20em] text-[#19d38a]">
+            {person.availability}
+          </span>
+      </div> */}
 
       <div className="mt-8">
-        <p className="text-[12px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
+        <p className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground">
           {intro.eyebrow}
         </p>
 
-        <h2 className="mt-3 max-w-[420px] text-[30px] font-semibold leading-[1.04] tracking-[-0.065em] sm:text-[40px] lg:text-[42px]">
+        <h2 className="mt-3 max-w-[360px] text-[30px] font-semibold leading-[1.02] tracking-[-0.075em] sm:text-[36px] lg:text-[36px]">
           {intro.headline}
         </h2>
 
-        <p className="mt-4 max-w-[460px] text-[15px] leading-7 text-muted-foreground">
+        <p className="mt-5 max-w-[360px] text-[14px] leading-7 text-muted-foreground">
           {intro.description}
         </p>
       </div>
 
       <div className="mt-8 grid grid-cols-2 gap-3">
-        <Button variant="primary" onClick={copyEmail} className="gap-2">
+        <Button variant="primary" onClick={copyEmail} className="h-10 gap-2 text-[13px]">
           <Send className="h-4 w-4" />
           Hire Me
         </Button>
 
-        <Button variant="secondary" onClick={copyEmail} className="gap-2">
+        <Button
+          variant="secondary"
+          onClick={copyEmail}
+          className="h-10 gap-2 text-[13px]"
+        >
           <Copy className="h-4 w-4" />
           Copy Email
         </Button>
       </div>
 
-      <div className="mt-5 rounded-[1rem] bg-secondary px-4 py-3">
-        <p className="text-sm text-muted-foreground">
-          {person.availability}
-        </p>
-      </div>
+
     </Card>
   );
 }

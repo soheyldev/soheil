@@ -69,6 +69,25 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+  font-size: 16px; /* پیشفرض */
+}
+
+/* @media (min-width: 640px) {
+  html {
+    font-size: 17px;
+  }
+}
+@media (min-width: 1024px) {
+  html {
+    font-size: 18px;
+  }
+} */
+
+@media (min-width: 1024px) {
+  html {
+    font-size: 18px;
+  }
 }
 
 body {
@@ -90,4 +109,9 @@ body {
 
 .no-scrollbar {
   scrollbar-width: none;
+}
+
+.card-hover-fix {
+  transform: translateZ(0);
+  will-change: transform;
 }

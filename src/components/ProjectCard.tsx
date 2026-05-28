@@ -10,7 +10,7 @@ type Props = {
 export function ProjectCard({ project }: Props) {
   return (
     <a href={project.href} className="group block">
-      <Card className="overflow-hidden transition-all duration-300 ease-[var(--ease-subtle)] hover:-translate-y-1 hover:border-foreground/20">
+      <Card className="overflow-hidden transition-all duration-500 ease-[var(--ease-subtle)] hover:-translate-y-1 group-hover:border-foreground/30">
         {project.image ? (
           <div className="relative aspect-[16/10] overflow-hidden bg-muted">
             <Image

@@ -9,7 +9,14 @@ export const portfolioData: PortfolioData = {
     email: "devsoheyl@gmail.com",
     avatar: "/images/avatar.jpg",
     profileImage: "/images/profile.jpg",
-    availability: "Available for project"
+    availability: "Available for work"
+  },
+
+  home: {
+    about: "I build reliable, scalable and maintainable software products. My work focuses on clean architecture, useful interfaces, performance, and solving real business problems through technology.",
+    experience: "+10",
+    deliveredProject: "12",
+    productFocused: "100%"
   },
 
   intro: {
@@ -83,10 +90,7 @@ export const portfolioData: PortfolioData = {
 
   about: {
     paragraphs: [
-      "I’m a Senior Software Engineer with nearly a decade of experience building software and data-driven solutions for banking, insurance, and pharmaceutical distribution businesses. My background spans software development, business intelligence, data warehousing, and project management.\
-      Over the years, I’ve worked as a Business Intelligence Specialist, Senior Software Developer, Data Warehouse Specialist, and Project Manager, giving me a broad perspective on both technical execution and business needs. I focus on designing scalable systems, improving processes, and delivering reliable solutions that create measurable value.\
-      Beyond my industry experience, I teach Python and enjoy helping others develop practical programming and problem-solving skills. Teaching has strengthened my ability to explain complex concepts clearly and communicate effectively with both technical and non-technical audiences.\
-      I hold a Master’s degree in Artificial Intelligence and Robotics, with a thesis focused on Semantic Segmentation in computer vision. This academic background has shaped my interest in AI, data, and intelligent systems, and continues to influence the way I approach engineering challenges."
+      "With nearly a decade of experience in banking and data-driven industries, I bridge the gap between complex technical execution and business needs. My expertise spans software architecture, business intelligence, and AI-powered solutions. I am passionate about building scalable, value-driven systems and mentoring others in Python development."
     ]
   },
 

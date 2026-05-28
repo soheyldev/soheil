@@ -10,7 +10,7 @@ export function Card({
     <div
       className={cn(
         "rounded-[1.35rem] border border-border bg-card text-card-foreground",
-        "shadow-[var(--shadow-soft)] dark:shadow-[var(--shadow-soft-dark)]",
+        "shadow-[var(--shadow-soft)] dark:shadow-[var(--shadow-soft-dark)] card-hover-fix",
         className
       )}
       {...props}

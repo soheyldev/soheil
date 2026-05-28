@@ -6,10 +6,10 @@ type Props = {
 
 export function Footer({ data }: Props) {
   return (
-    <footer className="border-t border-border pt-6">
+    <footer className="border-t border-border pt-3">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-muted-foreground">
-          © {new Date().getFullYear()} {data.person.name}. All rights reserved.
+          © {new Date().getFullYear()} {data.person.name}.
         </p>
 
         <div className="flex flex-wrap items-center gap-2">

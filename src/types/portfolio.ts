@@ -30,6 +30,12 @@ export type PortfolioData = {
     profileImage: string;
     availability: string;
   };
+  home: {
+    about: string;
+    experience: string;
+    deliveredProject: string;
+    productFocused: string;
+  };
   intro: {
     eyebrow: string;
     headline: string;
