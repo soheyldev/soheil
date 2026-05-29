@@ -21,11 +21,22 @@ export type Product = {
 };
 
 export type Education = {
+  id: number;
   title: string;
   description: string;
-  badge?: string;
+  degree: string;
   average: string;
   year: string;
+  university: string;
+};
+
+export type Experience = {
+  id: number;
+  title: string;
+  company: string;
+  from: string;
+  to: string;
+  detail: string;
 };
 
 
@@ -65,4 +76,5 @@ export type PortfolioData = {
   skills: string[];
   hobbies: string[];
   educations: Education[];
+  experiences: Experience[];
 };

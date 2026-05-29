@@ -3,6 +3,7 @@ import type { PortfolioData } from "@/types/portfolio";
 import { Card } from "@/components/ui/Card";
 import { SectionHeader } from "@/components/SectionHeader";
 import { EducationCard } from "./EducationCard";
+import { ExperienceCard } from "./ExperienceCard";
 
 
 
@@ -71,6 +72,16 @@ export function AboutSection({ data }: Props) {
 
 
 
+      <section id="experiences">
+        <SectionHeader label="Experience" />
+        <div className="grid gap-4 sm:grid-cols-2">
+          {data.experiences.map((experience) => (
+            <ExperienceCard key={experience.id} experience={experience} />
+          ))}
+        </div>
+      </section>
+
+
       <section id="educations">
         <SectionHeader label="Education" />
         <div className="grid gap-4 sm:grid-cols-2">
@@ -79,6 +90,7 @@ export function AboutSection({ data }: Props) {
           ))}
         </div>
       </section>
+
 
       <section  id="hobbies">
           <SectionHeader label="Hobbies"/>
@@ -93,6 +105,9 @@ export function AboutSection({ data }: Props) {
           ))}
         </div>
       </section>
+
+      {/* ToDo: Add certificate section */}
+      {/* ToDo: Add work experience section */}
 
     </div>
     
