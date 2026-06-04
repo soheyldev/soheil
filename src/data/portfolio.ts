@@ -7,7 +7,7 @@ export const portfolioData: PortfolioData = {
     location: "Tehran, Iran",
     currentCompany: "Behsazan Mellat Company",
     email: "devsoheyl@gmail.com",
-    avatar: "/images/avatar.jpg",
+    avatar: "/images/avatar.svg",
     profileImage: "/images/profile.jpg",
     availability: "Available for work"
   },
@@ -173,7 +173,7 @@ export const portfolioData: PortfolioData = {
   },
   {
     id: 3,
-    title: "Senior Software Engineer",
+    title: "Software Engineer",
     company: "Behsazan Mellat Company",
     from: "Mar 2023",
     to: "Oct 2025",

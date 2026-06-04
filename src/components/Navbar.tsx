@@ -35,16 +35,16 @@ const navItems: Array<{
     label: "About",
     icon: UserRound
   },
-  {
-    id: "projects",
-    label: "Projects",
-    icon: PanelsTopLeft
-  },
-  {
-    id: "products",
-    label: "Products",
-    icon: ShoppingBag
-  }
+  // {
+  //   id: "projects",
+  //   label: "Projects",
+  //   icon: PanelsTopLeft
+  // },
+  // {
+  //   id: "products",
+  //   label: "Products",
+  //   icon: ShoppingBag
+  // }
 ];
 
 export function Navbar({ activeTab, onTabChange, onHireClick }: Props) {

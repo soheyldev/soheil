@@ -30,21 +30,21 @@ export function HomeShell({ data }: Props) {
   }
 
   const content = useMemo(() => {
-    if (activeTab === "projects") {
-      return (
-        <div className="animate-in fade-in duration-300">
-          <ProjectsSection projects={data.projects} />
-        </div>
-      );
-    }
+    // if (activeTab === "projects") {
+    //   return (
+    //     <div className="animate-in fade-in duration-300">
+    //       <ProjectsSection projects={data.projects} />
+    //     </div>
+    //   );
+    // }
 
-    if (activeTab === "products") {
-      return (
-        <div className="animate-in fade-in duration-300">
-          <ProductsSection products={data.products} />
-        </div>
-      );
-    }
+    // if (activeTab === "products") {
+    //   return (
+    //     <div className="animate-in fade-in duration-300">
+    //       <ProductsSection products={data.products} />
+    //     </div>
+    //   );
+    // }
 
     if (activeTab === "about") {
       return (

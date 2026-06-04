@@ -16,16 +16,31 @@ type Props = {
 export function ContactSection({ data }: Props) {
   const [loading, setLoading] = useState(false);
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    setLoading(true);
+  // function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  //   event.preventDefault();
+  //   setLoading(true);
 
-    setTimeout(() => {
-      setLoading(false);
-      toast.success("Inquiry sent successfully");
-      event.currentTarget.reset();
-    }, 800);
-  }
+  //   setTimeout(() => {
+  //     setLoading(false);
+  //     toast.success("Inquiry sent successfully");
+  //     // event.currentTarget.reset();
+  //     (event.currentTarget as HTMLFormElement).reset();
+  //   }, 800);
+  // }
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  event.preventDefault();
+
+  const form = event.currentTarget;
+
+  setLoading(true);
+
+  await new Promise((r) => setTimeout(r, 800));
+
+  setLoading(false);
+  toast.success("Inquiry sent successfully");
+  form.reset();
+}
 
   return (
     <section id="contact">
